@@ -1,0 +1,71 @@
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+  max-width: 1170px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+
+  & .logo {
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+
+    & .titulo {
+      margin-left: 7px;
+      font-size: 17px;
+      transition: 0.3s ease-in-out;
+      font-weight: bold;
+    }
+
+    & .titulo:hover {
+      color: #1ed760;
+    }
+
+    & .imagem {
+      width: 100px;
+    }
+  }
+
+  & .navegacao {
+    & .menu {
+      display: flex;
+
+      & .item {
+        margin: 10px;
+
+        & a {
+          padding: 15px;
+          border-radius: 10%;
+          transition: 0.3s ease-in-out;
+        }
+
+        & a:hover {
+          background-color: #1ed760;
+          color: white;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .cabecalho {
+    justify-content: center;
+
+    & .logo {
+      margin-bottom: 30px;
+    }
+
+    & .navegacao {
+      & .menu {
+        & .item {
+          & a {
+            font-size: calc(0.6 + 1vw);
+          }
+        }
+      }
+    }
+  }
+}

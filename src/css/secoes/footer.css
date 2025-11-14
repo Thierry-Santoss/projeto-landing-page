@@ -1,0 +1,75 @@
+.rodape {
+  padding: 80px 0 20px 0;
+
+  & .navegacao {
+    max-width: 1170px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    & .redes-sociais {
+      display: flex;
+
+      & .rede-social {
+        margin: 0 10px;
+        font-size: 30px;
+        border: 1px solid #111;
+        border-radius: 50%;
+        padding: 15px;
+        width: 65px;
+        display: flex;
+        justify-content: center;
+        transition: 0.3s ease-in-out;
+      }
+
+      & .rede-social:hover {
+        background-color: #1ed760;
+      }
+    }
+
+    & .logo {
+      display: flex;
+      align-items: center;
+      text-transform: uppercase;
+
+      & .titulo {
+        margin-left: 7px;
+        font-size: 17px;
+        transition: 0.3s ease-in-out;
+        font-weight: bold;
+      }
+
+      & .titulo:hover {
+        color: #1ed760;
+      }
+
+      & .imagem {
+        width: 100px;
+      }
+    }
+  }
+
+  & .copyright {
+    margin-top: 70px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 900px) {
+  .rodape {
+    & .navegacao {
+      justify-content: center;
+      & .logo {
+        margin-bottom: 30px;
+      }
+
+      & .redes-sociais,
+      .logo {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  }
+}
